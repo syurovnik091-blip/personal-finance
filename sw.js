@@ -1,6 +1,6 @@
 /* Generated from the production build only. Never caches financial records. */
-const VERSION = "a42c209c1bf45bef0d40";
-const ASSETS = ["assets/index-B9Grx3Lf.css","assets/index-BI9qeh4k.js","icons/apple-touch-icon.png","icons/finance-192.png","icons/finance-512.png","icons/finance-maskable-512.png","index.html","manifest.webmanifest"];
+const VERSION = "0d1035a7ed3efdd336c7";
+const ASSETS = ["assets/index-BeIu2VCN.css","assets/index-CxAupalG.js","icons/apple-touch-icon.png","icons/finance-192.png","icons/finance-512.png","icons/finance-maskable-512.png","index.html","manifest.webmanifest"];
 const SCOPE = self.registration.scope;
 const PREFIX = "personal-finance-shell:"+SCOPE+":";
 const CACHE = PREFIX+VERSION;
