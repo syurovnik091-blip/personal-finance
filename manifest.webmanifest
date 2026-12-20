@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Personal Finance",
+  "short_name": "Finance",
+  "description": "Личный финансовый помощник",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10131b",
+  "theme_color": "#10131b",
+  "icons": [
+    {"src":"icons/finance-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/finance-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/finance-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
